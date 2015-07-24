@@ -1,0 +1,2 @@
+# Installation
+To install the perspective firstly download and install eclipse for Java. Then create a new workspace, git clone and import both the DAWN scisoft and scisoft core repositories and follow any associated information on setup et cetera. The powder tool kit project may then be git cloned and imported. Running eclipse from the DAWN plugins will allow the perspective to be used, to get the perspective simply select the powder perspective from the perspectives tab.
